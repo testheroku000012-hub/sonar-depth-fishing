@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SONAR DEPTH — blind-trench fishing</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%237df2ff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffd94d'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #02101e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    width: min(100vw, calc(100vh * 1.6));
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    display: block;
+    background: #04182c;
+    box-shadow: 0 0 60px rgba(0, 200, 255, 0.25);
+    cursor: crosshair;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="SONAR DEPTH game canvas"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
